@@ -38,7 +38,7 @@
 		"prepublishOnly": "Build 'Source/**/*.ts'"
 	},
 	"dependencies": {
-		"@playform/pipe": "0.1.6",
+		"@playform/pipe": "0.1.7",
 		"astro": "*",
 		"beasties": "0.5.7",
 		"deepmerge-ts": "8.0.2"
