@@ -44,7 +44,7 @@
 		"deepmerge-ts": "8.0.2"
 	},
 	"devDependencies": {
-		"@playform/build": "0.3.5"
+		"@playform/build": "0.3.6"
 	},
 	"publishConfig": {
 		"access": "public",
