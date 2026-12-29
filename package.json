@@ -41,7 +41,7 @@
 		"@playform/pipe": "0.1.7",
 		"astro": "*",
 		"beasties": "0.5.7",
-		"deepmerge-ts": "8.0.3"
+		"deepmerge-ts": "9.0.0"
 	},
 	"devDependencies": {
 		"@playform/build": "0.3.6"
